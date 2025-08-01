@@ -1,0 +1,34 @@
+File Storage System
+--------------------
+like google drive, drop box , internal system etc
+
+Functional requirements
+-----------------------
+1. upload file
+2. delete file
+3. folder management
+4. share a file with others
+5. search a file(by name, date meta data) etc
+6. download a file
+7. version control (optional)
+8. access control(optional)
+
+Non-functional requirements
+----------------------------
+1. Scalability  : should be able to handle millions of files
+2. High Availability  : No single point of failure
+3. Security : file encryption, access control
+4. Performance : Fast read/ write
+5. Durability : file should not get corrupt or lost
+6. Concurrency : multiple people can operation simultaneously
+
+Entity/ Objects
+--------------------------------------
+1. File : id(int), name(String), Owner(User), MetaData, byteData
+2. MetaData : id(int) , Type, DateTime, Location
+3. Type: Enum(Pdf, Excel, Txt etc)
+4. User : id , name ,email
+5. Folder: id , name , parent folder,List of Files, List of Folders
+6. Permission : fileId, userId , access type(OWNER, READ,WRITE)
+7. File Version : fileId, version, content
+

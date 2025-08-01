@@ -1,0 +1,45 @@
+Vending Machine
+-------------------
+1. Vending machine
+2. With fix number of & fix number of item per slot
+3. Item will  have price/name/pic etc
+4. slot will  have available item
+4. user can see put  mutiple item on cart (only available one )
+5. check out
+6. do payment(by coins)
+7. collect the item
+8. item will be reduced from inventory
+9. seller can fill the inventory (optional)
+10. should alert the seller if inventory is empty (optional)
+----------
+
+Entities
+--------------------------------
+VendingMachine
+Slot
+Item
+Payment
+Coin
+-----------------------------
+
+this is done by state pattern : for each state it will have different implication and different outcome
+states
+----
+1. idleState
+2. hasMoneyState
+3. dispensingState
+4. refundingState
+5. outOfStockState
+-------------------------
+classes
+
+Item : id, name, price, pic
+Slot : id ,itemId, capacity, qty
+VendingMachine : id, List slotIds
+Money : ONE_RUPEE(1), TWO_RUPEE(5), FIVE_RUPEE(10), TEN_RUPEE(25), TWENTY_RUPEE(20), FIFTY_RUPEE(50), HUNDRED_RUPEE(100);
+----------
+state
+idleState :  makePayment-> hasMoneyState, paymentFailed
+hasMoneyState : selectItems,submit -> dispensingState, cancelTransaction->refundingState
+dispensingState : dipense item, reduce qty -> if 0 -> outOfStockState
+refundingState : putOutMoney, transaction finished

@@ -1,0 +1,40 @@
+parking lot design
+----------------------------
+requirements
+
+2. A building has multiple parking floors
+3. multiple type of parking slots(small,medium,big)
+4. multiple type of vahicle support( like bike, car, truck , bus etc)
+5. entry/ exit gates
+6. generate receipt at entry gate
+7. collect fees at exit gate
+8. calculate fees based on vahicle type & time
+9. maintain status of available spots
+10. assign nearest parking spot
+11. admin to remove add floor --- later on
+
+------------------
+entity
+
+************
+Building
+Floors
+Vehicle
+VehicleType :  Car ,Truck , bike etc
+Slot
+SlotSize: small, medium,big
+Gate
+GateType : Entry,Exit
+Gate Status : Open, Closed
+ParkingTicket
+Transaction
+------------------
+
+
+questions
+parking stretgies: parking near to elevator,near to entrance
+
+
+
+
+

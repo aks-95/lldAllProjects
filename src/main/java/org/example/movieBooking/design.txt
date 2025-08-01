@@ -1,0 +1,33 @@
+movie booking platform similar to book myshow
+------****-------------***----------***------
+1. user should login to platform
+2. based on location
+3. user should be able to see list movies
+4. select a  movie
+5. user should be able to choose date, theater, choose time slot
+6. see  the all seat with status, select the seats
+7. princing will depend on the seat type && movie
+8. book the seats
+8.1. seats will be blocked for 5mins, if payment not done than it will be released
+9. make the payment
+10. get ticket for the show
+11. option for theater to add movie && seats
+12. add theater, add slots
+13. user should be able to book & cancel the ticket
+14. assume booking for one day(next day only)
+------****-------------***----------***------
+------****-------------***----------***------
+classes & enum
+---000----000---000--000---0000----0000-000-00--00000-000-0-0000-0
+User : id,name,email
+Cinema : List Halls
+Hall : List Seat
+Movie Show: Movie,TimeSlot,Hall
+Seat :  seatNumber,Status
+Status : EMPTY,BOOKED,ON_HOLD,NOT_AVAILABLE
+Ticket : userId, ciema id, bookingid ,seat id,hall id , TimeSlot , Movie, Payment
+City: name, List Cinema
+Movie: name,language, duration
+Payment
+--
+

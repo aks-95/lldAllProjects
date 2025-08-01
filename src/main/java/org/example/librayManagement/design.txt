@@ -1,0 +1,33 @@
+library management system
+----------****------------
+user management
+1. enroll user(student)
+2. have book history
+book management
+1. add book , edit book details
+2. can have multiple copies
+lending management
+1. user can borrow book
+2. member can return books
+3.
+
+
+1. Enroll user(student, admin etc)
+2. Enroll books , their count
+3. select books
+4. checkout books
+5. assign books to a student
+6. give notification to student to return the books
+7. take back book to libarey
+8. student can checkout the books
+9. search book by genere, title , author etc
+10. update book info
+11. fine & related regulation
+------***---
+entity
+
+User : librarian, member
+Library
+Book :
+Author
+
