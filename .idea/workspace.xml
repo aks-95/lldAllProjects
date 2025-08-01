@@ -5,11 +5,38 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="66ee4886-9390-4171-810c-b080e706f32f" name="Changes" comment="lld designs">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/fileStorageSystem/fileStroageSystem.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/fileStorageSystem/fileStroageSystem.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/librayManagement/design.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/librayManagement/design.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/movieBooking/bookMyShow.drawio" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/movieBooking/bookMyShow.drawio" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/movieBooking/bookMyShow.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/movieBooking/bookMyShow.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/movieBooking/design.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/movieBooking/design.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/design.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/design.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Building.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Building.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Bus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Bus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/DoorStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/DoorStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/EntryGate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/EntryGate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/ExitGate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/ExitGate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Floor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Floor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Gate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Gate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/MotorCycle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/MotorCycle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/ParkingTicket.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/ParkingTicket.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/PaymentStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/PaymentStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Slot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Slot.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/SlotStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/SlotStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/SlotType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/SlotType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/dto/Vechicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/dto/Vechicle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkingLot/parkingLot.drawio" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/parkingLot/parkingLot.drawio" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/Design.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/Design.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/VendingMachineManger.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/VendingMachineManger.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/dto/Coin.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/dto/Coin.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/dto/Item.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/dto/Item.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/dto/Slot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/dto/Slot.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/dto/State.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/dto/State.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/vendingMachine/dto/VendingMachine.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lld/vendingMachine/dto/VendingMachine.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,6 +46,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "aks-95"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/aks-95/lldAllProjects",
+    "accountId": "50fa17e1-e8fd-4a86-b9c1-e6627a3924db"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
@@ -36,6 +75,26 @@
     &quot;onboarding.tips.debug.path&quot;: &quot;/Users/akshay/Code/lldAllProjects/src/main/java/org/example/Main.java&quot;
   }
 }</component>
+  <component name="RunManager">
+    <configuration name="VendingMachineManger" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lld.vendingMachine.VendingMachineManger" />
+      <module name="lldAllProjects" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="lld.vendingMachine.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.VendingMachineManger" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -53,7 +112,15 @@
       <option name="project" value="LOCAL" />
       <updated>1754053578621</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="lld designs">
+      <option name="closed" value="true" />
+      <created>1754053614121</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1754053614121</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -75,7 +142,7 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <url>file://$PROJECT_DIR$/src/main/java/lld/Main.java</url>
           <line>13</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>

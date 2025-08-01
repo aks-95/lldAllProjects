@@ -2,7 +2,7 @@ package lld.vendingMachine;
 
 import lld.vendingMachine.dto.Coin;
 import lld.vendingMachine.dto.VendingMachine;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 
 import java.util.Scanner;
 
