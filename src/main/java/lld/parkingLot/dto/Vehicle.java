@@ -2,9 +2,9 @@ package lld.parkingLot.dto;
 
 import java.util.List;
 
-public interface Vechicle {
+public interface Vehicle {
     int getNumberOfWheel();
     String getNumberPlate();
-    double hourlyChargeRates();
-    List<SlotType> getPrefferedSlots();
+    double perSecondChargeRates();
+    List<SlotType> getPreferredSlots();
 }

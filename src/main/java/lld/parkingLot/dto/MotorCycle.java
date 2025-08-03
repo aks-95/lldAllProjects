@@ -3,7 +3,7 @@ package lld.parkingLot.dto;
 import java.util.Arrays;
 import java.util.List;
 
-public class MotorCycle implements Vechicle {
+public class MotorCycle implements Vehicle {
     String numberPlate;
     public MotorCycle(String numberPlate) {
         this.numberPlate = numberPlate;
@@ -19,12 +19,18 @@ public class MotorCycle implements Vechicle {
     }
 
     @Override
-    public double hourlyChargeRates() {
+    public double perSecondChargeRates() {
         return 2;
     }
 
     @Override
-    public List<SlotType> getPrefferedSlots() {
+    public List<SlotType> getPreferredSlots() {
         return Arrays.asList(SlotType.SMALL);
+    }
+    @Override
+    public String toString() {
+        return "MotoCycle{" +
+                "numberPlate='" + numberPlate + '\'' +
+                '}';
     }
 }

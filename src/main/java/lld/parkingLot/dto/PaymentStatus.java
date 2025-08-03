@@ -3,5 +3,6 @@ package lld.parkingLot.dto;
 public enum PaymentStatus {
     PAID,
     DUE,
-    CANCELLED
+    CANCELLED,
+    PAYMENT_PROCESS_STARTS
 }
